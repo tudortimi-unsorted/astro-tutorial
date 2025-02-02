@@ -5,6 +5,6 @@ import preact from "@astrojs/preact";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://tudortimi-astro-tutorial.netlify.app",
+  site: "https://test.astro.tudortimi.com",
   integrations: [preact()]
 });
